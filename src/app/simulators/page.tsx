@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { Activity, ArrowRight, Calculator, Check, HeartPulse, Radar, ScanHeart, Waves, type LucideIcon } from "lucide-react";
+import { Activity, ArrowRight, Calculator, Check, HeartPulse, Radar, ScanHeart, Sigma, Waves, type LucideIcon } from "lucide-react";
 import { PageHero } from "@/components/ui/PageHero";
 import { InsideYourHeartCard } from "@/components/ui/ToolShowcase";
 import { insideYourHeart, simulators } from "@/lib/tools-data";
 import { brand } from "@/lib/site-data";
 
-const description = `Free cardiology simulators and tools from ${brand.name}: a 3D echo simulator, a TEE simulator, a cardiac CT simulator, a 12-lead ECG simulator, a virtual cath lab, 30 graded echo calculators and an animated patient guide to angiogram and angioplasty. Practise in your browser.`;
+const description = `Free cardiology simulators and tools from ${brand.name}: a 3D echo simulator, a TEE simulator, a cardiac CT simulator, a 12-lead ECG simulator, a virtual cath lab, 30 graded echo calculators, a SYNTAX score calculator and an animated patient guide to angiogram and angioplasty. Practise in your browser.`;
 
 export const metadata: Metadata = {
   title: "Simulators",
@@ -28,6 +28,7 @@ const heroIcons: Record<(typeof simulators)[number]["id"], LucideIcon> = {
   ecg: Activity,
   cath: HeartPulse,
   calc: Calculator,
+  syntax: Sigma,
 };
 
 const steps = [
@@ -43,9 +44,9 @@ export default function SimulatorsPage() {
       <PageHero
         eyebrow="Free simulation lab"
         title="Practise cardiology hands-on"
-        description="Six free tools for echo, TEE, cardiac CT, ECG and the cath lab. Pick one and start practising in your browser, no sign-up."
+        description="Seven free tools for echo, TEE, cardiac CT, ECG and the cath lab. Pick one and start practising in your browser, no sign-up."
       >
-        <div className="mx-auto mt-8 grid max-w-4xl grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+        <div className="mx-auto mt-8 grid max-w-4xl grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-7">
           {simulators.map((s) => {
             const Icon = heroIcons[s.id];
             return (

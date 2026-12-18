@@ -33,6 +33,7 @@ export const navGroups: NavGroup[] = [
       { label: "TEE Simulator", href: "/tee-simulator", description: "Transoesophageal echo views and Doppler" },
       { label: "CT Simulator", href: "/ct-simulator", description: "Cardiac CT and CT coronary angiography" },
       { label: "Echo Calculators", href: "/echo-calculators", description: "Graded echo measurements and formulas" },
+      { label: "RRP Cardio SYNTAX Score", href: "/syntax-score", description: "Score lesions, draft the CAG report" },
     ],
   },
   {

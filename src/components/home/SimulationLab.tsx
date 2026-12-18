@@ -10,6 +10,7 @@ import {
   HeartPulse,
   Radar,
   ScanHeart,
+  Sigma,
   Waves,
 } from "lucide-react";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -23,6 +24,7 @@ const ICONS = {
   ecg: Activity,
   cath: HeartPulse,
   calc: Calculator,
+  syntax: Sigma,
 };
 
 /** Home page: the free simulation lab, all tools as equal cards. */

@@ -353,3 +353,8 @@ details[open]::details-content { block-size: auto; }
 .section-tint { position: relative; isolation: isolate; background: linear-gradient(180deg, var(--color-mist-50), #fff 70%); }
 .section-tint::before { content: ""; position: absolute; inset: 0; z-index: -1; background-image: radial-gradient(rgb(30 58 138 / .09) 1px, transparent 1.2px); background-size: 22px 22px; mask-image: linear-gradient(180deg, black, transparent 85%); pointer-events: none; }
 .section-tint::after { content: ""; position: absolute; z-index: -1; top: -6rem; right: -8rem; width: 32rem; height: 32rem; border-radius: 9999px; background: radial-gradient(circle, rgb(245 179 1 / .14), transparent 65%); pointer-events: none; }
+
+/* Segment numbers over the 3D coronary view (positioned by coronary-scene.ts) */
+.seg-labels .seg-label { position: absolute; left: 0; top: 0; min-width: 18px; padding: 3px 5px; border-radius: 999px; background: #0a1233; border: 1px solid #4f68cd; color: #eef1fb; font: 600 10px/1 var(--font-body); text-align: center; white-space: nowrap; transition: opacity .15s; }
+.seg-labels .seg-label[data-active] { background: #f5b301; border-color: #f5c542; color: #0a1233; }
+.seg-labels-angio .seg-label { background: rgb(255 255 255 / .82); border-color: transparent; color: #1f2937; }
