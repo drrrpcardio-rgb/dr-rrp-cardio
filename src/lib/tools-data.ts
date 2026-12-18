@@ -54,6 +54,15 @@ export const simulators = [
     image: "/images/sim-calculators.jpg",
     points: ["30 graded calculators", "Shared patient BSA", "Copy or print a report"],
   },
+  {
+    id: "syntax",
+    title: "RRP Cardio SYNTAX Score",
+    tag: "Tool",
+    text: "Tap the lesions on a coronary diagram and get the SYNTAX score I with a line-by-line breakdown, a draft angiogram report and a plain-language page for the patient.",
+    href: "/syntax-score",
+    image: "/images/sim-syntax.jpg",
+    points: ["All 25 segments, right or left dominance", "Draft CAG report to edit and print", "Printable patient explanation"],
+  },
 ] as const;
 
 /**
