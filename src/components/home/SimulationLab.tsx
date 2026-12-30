@@ -9,7 +9,6 @@ import {
   Calculator,
   HeartPulse,
   Radar,
-  ScanHeart,
   Sigma,
   Waves,
 } from "lucide-react";
@@ -20,7 +19,6 @@ import { simulators } from "@/lib/tools-data";
 const ICONS = {
   echo: Waves,
   tee: Radar,
-  ct: ScanHeart,
   ecg: Activity,
   cath: HeartPulse,
   calc: Calculator,
@@ -42,7 +40,7 @@ export function SimulationLab() {
           eyebrow="Free simulation lab"
           title="Learn it. Then practise it."
           accent="practise"
-          description="Courses give you the theory. The simulators let you practise echo, TEE, cardiac CT, ECG and cath lab skills before you meet a patient, free in your browser."
+          description="Courses give you the theory. The simulators let you practise echo, TEE, ECG and cath lab skills before you meet a patient, free in your browser."
         />
 
         {/* The other tools */}

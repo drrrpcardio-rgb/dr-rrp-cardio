@@ -14,9 +14,9 @@ import { simulators } from "@/lib/tools-data";
 const PRACTICE: Record<string, string[]> = {
   ecg: ["ecg"],
   echo: ["echo", "tee", "calc"],
-  "cath-lab": ["cath", "ct"],
+  "cath-lab": ["cath"],
   ivus: ["cath"],
-  "interventional-cardiology": ["cath", "ct", "ecg"],
+  "interventional-cardiology": ["cath", "ecg"],
 };
 
 export function generateStaticParams() {

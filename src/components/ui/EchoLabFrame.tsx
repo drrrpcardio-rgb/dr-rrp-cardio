@@ -9,7 +9,7 @@ interface LabFrameProps {
   loadingText?: string;
 }
 
-/** A static lab (echo, CT) in an iframe with a loading cover and a fullscreen button (opens the lab on its own page where fullscreen is not supported). */
+/** A static lab (echo, TEE) in an iframe with a loading cover and a fullscreen button (opens the lab on its own page where fullscreen is not supported). */
 export function EchoLabFrame({
   src: SRC = "/echo-lab/index.html",
   title = "Dr. RRP Cardio Echo Lab",
