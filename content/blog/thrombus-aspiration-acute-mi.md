@@ -32,8 +32,12 @@ cta:
 A 74-year-old man came to the emergency room with chest pain and breathlessness. He had smoked for 30 years and drunk alcohol for 10. An outside hospital had given loading doses of antiplatelets before referring him.
 
 - **Vital signs:** HR 92/min, BP 160/100 mmHg, RR 22/min, SpO2 100% on room air.
-- **ECG:** inferior ST elevation with reciprocal ST depression in the anterior leads.
+- **ECG:** atrial fibrillation, and inferior ST elevation with reciprocal ST depression in the anterior leads.
 - **Echo:** inferior hypokinesia, mild LV systolic dysfunction, mild MR and TR, congested IVC.
+
+![12-lead ECG with rhythm strip showing atrial fibrillation, ST elevation in the inferior leads and ST depression in the anterior leads](/images/blog/thrombus-aspiration/admission-ecg.jpg)
+
+*Figure 1. ECG with rhythm strip: atrial fibrillation with inferior ST elevation (II, III and aVF) and reciprocal ST depression in the anterior leads.*
 
 ### Angiogram: triple vessel disease
 
@@ -49,21 +53,21 @@ The culprit was a dominant RCA with a mid-to-distal thrombotic occlusion. The PD
 
 <!-- VIDEO: /images/blog/thrombus-aspiration/rca-diagnostic.mp4 loop -->
 
-*Figure 1. The culprit: a large, dominant RCA with heavy thrombus in the mid to distal segment.*
+*Figure 2. The culprit: a large, dominant RCA with heavy thrombus in the mid to distal segment.*
 
 <div class="media-pair">
 <figure>
 
 <!-- VIDEO: /images/blog/thrombus-aspiration/left-system-view-1.mp4 loop -->
 
-*Figure 2a. Left system, view 1: disease in the LAD and circumflex territory.*
+*Figure 3a. Left system, view 1: disease in the LAD and circumflex territory.*
 
 </figure>
 <figure>
 
 <!-- VIDEO: /images/blog/thrombus-aspiration/left-system-view-2.mp4 loop -->
 
-*Figure 2b. Left system, view 2: the LAD and its branches.*
+*Figure 3b. Left system, view 2: the LAD and its branches.*
 
 </figure>
 </div>
@@ -84,30 +88,30 @@ A large, dominant artery, totally occluded by heavy clot, with the distal bed hi
 
 <!-- VIDEO: /images/blog/thrombus-aspiration/before-aspiration.mp4 loop -->
 
-*Figure 3a. Before: the wire is across, but the mid to distal RCA is full of clot and the distal bed barely fills.*
+*Figure 4a. Before: the wire is across, but the mid to distal RCA is full of clot and the distal bed barely fills.*
 
 </figure>
 <figure>
 
 <!-- VIDEO: /images/blog/thrombus-aspiration/during-aspiration.mp4 loop -->
 
-*Figure 3b. During: the 6F aspiration catheter tracks over the wire through the clot, with suction on.*
+*Figure 4b. During: the 6F aspiration catheter tracks over the wire through the clot, with suction on.*
 
 </figure>
 <figure>
 
 <!-- VIDEO: /images/blog/thrombus-aspiration/after-aspiration.mp4 loop -->
 
-*Figure 3c. After: flow is restored and the PDA and PLV now fill, giving a clear landing zone for the stent.*
+*Figure 4c. After: flow is restored and the PDA and PLV now fill, giving a clear landing zone for the stent.*
 
 </figure>
 </div>
 
 <!-- VIDEO: /images/blog/thrombus-aspiration/final-result.mp4 loop -->
 
-*Figure 4. Final result: the stented RCA, with TIMI III flow down to the PDA and PLV.*
+*Figure 5. Final result: the stented RCA, with TIMI III flow down to the PDA and PLV.*
 
-Afterwards he developed atrial fibrillation with a fast ventricular rate, which was cardioverted with drugs. The non-culprit disease was planned for medical management.
+Afterwards the atrial fibrillation had a fast ventricular rate and was cardioverted with drugs. The non-culprit disease was planned for medical management.
 
 ## Why the clot matters
 
@@ -117,7 +121,7 @@ Thrombus and debris can shower downstream during wiring, ballooning or stenting.
 
 ![Three panels: an occluded artery, debris showering downstream during PCI, and an open artery with blocked microvessels](/images/blog/thrombus-aspiration/clot-to-no-reflow.svg)
 
-*Figure 5. How clot turns a successful-looking PCI into poor myocardial reperfusion. Schematic, not to scale.*
+*Figure 6. How clot turns a successful-looking PCI into poor myocardial reperfusion. Schematic, not to scale.*
 
 ## From enthusiasm to caution
 
@@ -163,7 +167,7 @@ Technique matters, because a clot that slips from the catheter can end up in the
 
 ![Aspiration technique: syringe suction on, catheter advanced slowly through the clot, then withdrawn under suction into the guide](/images/blog/thrombus-aspiration/aspiration-technique.svg)
 
-*Figure 6. The three moments that matter: suction before contact, a slow pass, and continuous suction on the way out.*
+*Figure 7. The three moments that matter: suction before contact, a slow pass, and continuous suction on the way out.*
 
 1. Confirm good guide support and coaxial engagement.
 2. Prepare and flush the aspiration catheter fully.
