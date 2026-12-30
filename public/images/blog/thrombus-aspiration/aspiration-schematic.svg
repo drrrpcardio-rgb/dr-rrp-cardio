@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-label="Illustration of an aspiration catheter removing thrombus from a coronary artery, with fragments drifting toward the microvessels"><rect width="100%" height="100%" fill="#fff"/>
+    <defs>
+     <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9a3a3"/><stop offset=".5" stop-color="#f7d4d1"/><stop offset="1" stop-color="#e9a3a3"/></linearGradient>
+     <linearGradient id="blood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9545c"/><stop offset=".5" stop-color="#ef7b80"/><stop offset="1" stop-color="#d9545c"/></linearGradient>
+     <marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1e3a8a"/></marker>
+    </defs>
+    <text x="24" y="34" font-family="Fraunces,Georgia,serif" font-size="19" font-weight="600" fill="#101c4e">Culprit artery: clot meets catheter</text>
+    <!-- artery -->
+    <path d="M20 170 C160 150 300 150 430 170 C500 180 540 175 620 150 L620 270 C540 250 500 255 430 262 C300 278 160 280 20 262Z" fill="url(#wall)"/>
+    <path d="M20 186 C160 168 300 168 430 186 C500 196 540 190 620 168 L620 252 C540 236 500 240 430 246 C300 260 160 262 20 246Z" fill="url(#blood)"/>
+    <!-- plaque -->
+    <path d="M300 168 C320 182 360 186 400 176 L400 172 C360 166 330 164 300 168Z" fill="#f3d27a"/>
+    <!-- thrombus -->
+    <path d="M318 182 C330 176 352 176 372 184 C392 192 398 214 388 232 C376 252 344 256 326 244 C306 232 302 196 318 182Z" fill="#6e0f17"/>
+    <circle cx="340" cy="206" r="7" fill="#8c1a24"/><circle cx="366" cy="224" r="6" fill="#8c1a24"/><circle cx="352" cy="238" r="4" fill="#8c1a24"/>
+    <!-- catheter -->
+    <rect x="20" y="206" width="290" height="16" rx="8" fill="#2f47b8"/>
+    <rect x="20" y="210" width="290" height="8" rx="4" fill="#7d92dd"/>
+    <!-- fragments being sucked -->
+    <circle cx="300" cy="200" r="4" fill="#6e0f17"/><circle cx="286" cy="214" r="3" fill="#6e0f17"/><circle cx="262" cy="214" r="3" fill="#6e0f17"/><circle cx="236" cy="214" r="2.5" fill="#6e0f17"/>
+    <path d="M232 238 L150 238" stroke="#1e3a8a" stroke-width="2.5" marker-end="url(#ar)"/>
+    <text x="110" y="304" font-size="13" font-weight="600" fill="#1e3a8a" font-family="Manrope,Segoe UI,Helvetica,Arial,sans-serif">suction draws clot back</text>
+    <!-- embolising debris -->
+    <circle cx="430" cy="210" r="4" fill="#6e0f17"/><circle cx="468" cy="222" r="3" fill="#6e0f17"/><circle cx="505" cy="206" r="3" fill="#6e0f17"/>
+    <!-- microvessels -->
+    <g stroke="#d9545c" stroke-width="3" fill="none" stroke-linecap="round">
+     <path d="M560 300 C560 330 540 350 520 372"/><path d="M560 300 C566 334 584 352 604 372"/><path d="M548 336 C540 350 530 356 518 352"/><path d="M574 340 C586 348 594 346 606 340"/>
+    </g>
+    <path d="M560 262 L560 300" stroke="#d9545c" stroke-width="5"/>
+    <circle cx="522" cy="368" r="4" fill="#6e0f17"/>
+    <!-- labels -->
+    <g font-family="Manrope,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#2b3242">
+     <line x1="80" y1="206" x2="80" y2="118" stroke="#8b91a3"/><text x="40" y="110">Aspiration catheter</text>
+     <line x1="350" y1="178" x2="350" y2="118" stroke="#8b91a3"/><text x="318" y="110">Thrombus</text>
+     <line x1="370" y1="170" x2="420" y2="86" stroke="#8b91a3"/><text x="400" y="78">Ruptured plaque</text>
+     <line x1="470" y1="222" x2="430" y2="318" stroke="#8b91a3"/><text x="340" y="336">Distal embolisation</text>
+     <text x="486" y="394">Microvessels</text>
+    </g>
+   </svg>
