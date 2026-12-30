@@ -13,6 +13,8 @@ export interface SessionData {
   title: string;
   /** ISO date used for "Upcoming" vs "Recently Held" comparison. */
   isoDate: string;
+  /** Set while the real date is not fixed; `isoDate` is then only a placeholder. */
+  dateTba?: boolean;
   displayDate: string;
   time: string;
   /** Optional — omit rather than filling with a placeholder venue. */
@@ -68,7 +70,8 @@ export const featuredSession: SessionData = {
   mode: "hybrid",
   title: "ECG – Level 2: Lecture & Hands-on Workshop",
   isoDate: "2026-12-31",
-  displayDate: "December 2026 (exact date to be announced)",
+  dateTba: true,
+  displayDate: "Date to be announced",
   time: "Time to be announced",
   venue: "Aasai Health Care",
   venueMapUrl:
@@ -93,6 +96,7 @@ export const featuredSession: SessionData = {
 /** Every session on the site currently follows this lecture → break → hands-on template. */
 export const allSessions: SessionData[] = [featuredSession, ecgLevel1Session];
 
+/** A session whose date is still to be announced always counts as upcoming. */
 export function isUpcoming(session: SessionData, today: Date = new Date()) {
-  return new Date(session.isoDate) >= today;
+  return session.dateTba || new Date(session.isoDate) >= today;
 }

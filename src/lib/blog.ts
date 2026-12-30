@@ -99,12 +99,12 @@ const WATERMARK =
   '<span class="media-brand__mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 44 44" fill="none"><circle cx="22" cy="22" r="20" stroke="#fff" stroke-width="2.6"/><path d="M6.5 24H14C15 21.8 17 21.8 18 24H19.5L21 27L24 9.5L27.5 34L29.5 24H31C32.5 20.4 35 20.4 36.5 24H37.5" stroke="#f5b301" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Dr. RRP</b><i>Cardio</i></span>';
 
 /**
- * Turns the `<!-- VIDEO: /path/clip.mp4 -->` placeholders into players (poster = the .png with the same name).
+ * Turns the `<!-- VIDEO: /path/clip.mp4 -->` placeholders into players (poster = the .jpg with the same name).
  * Add the word `loop` (`<!-- VIDEO: /path/clip.mp4 loop -->`) for short angiogram runs that should play silently on repeat.
  */
 function withVideos(md: string): string {
   return md.replace(/<!--\s*VIDEO:\s*(\S+?\.mp4)([^>]*)-->/g, (_all, src: string, opts: string) => {
-    const posterPath = src.replace(/\.mp4$/, ".png");
+    const posterPath = src.replace(/\.mp4$/, ".jpg");
     const poster = fs.existsSync(path.join(process.cwd(), "public", posterPath)) ? ` poster="${posterPath}"` : "";
     // Looping clips start (and download) only when scrolled into view: see LazyVideos in the post page.
     const playback = /\bloop\b/.test(opts) ? 'muted loop preload="none" data-autoplay' : 'preload="none"';
@@ -151,12 +151,12 @@ export function getPost(slug: string): Post | null {
   const raw = (marked.parse(withVideos(body), { async: false }) as string)
     .replace(
       /<img ([^>]*src="[^"]+\.(?:png|jpe?g)"[^>]*)>/g,
-      (_all, attrs: string) => `<span class="media-brand" oncontextmenu="return false">${WATERMARK}<img draggable="false" ${attrs}></span>`,
+      (_all, attrs: string) => `<span class="media-brand" oncontextmenu="return false">${WATERMARK}<img loading="lazy" decoding="async" draggable="false" ${attrs}></span>`,
     )
     .replace(
       /<img ([^>]*src="([^"]+\.svg)"[^>]*)>/g,
       (_all, attrs: string, src: string) =>
-        `<a class="figure-zoom" href="${src}" target="_blank" rel="noopener" title="Open the diagram full size"><img ${attrs}></a>`,
+        `<a class="figure-zoom" href="${src}" target="_blank" rel="noopener" title="Open the diagram full size"><img loading="lazy" decoding="async" ${attrs}></a>`,
     );
   const withIds = withHeadingIds(raw);
   // Number the reference list (ref-1, ref-2, ...) so <sup><a href="#ref-2">2</a></sup> in the text can jump to it.

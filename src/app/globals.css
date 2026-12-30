@@ -341,6 +341,13 @@ textarea:focus-visible,
 @keyframes heartbeat-draw { to { stroke-dashoffset: 0; } }
 @keyframes heartbeat-pulse { to { stroke-dashoffset: 0; } }
 
+/* Hero entrance: a short rise with no fade, so the text is readable from the first paint. */
+.hero-rise { animation: hero-rise .6s cubic-bezier(.22, 1, .36, 1) both; }
+@keyframes hero-rise { from { transform: translateY(18px); } }
+
+/* Off-screen home sections: the browser skips their layout, paint and animations until they are close to view. */
+.defer-section { content-visibility: auto; contain-intrinsic-size: auto 800px; }
+
 /* Route-change progress bar. */
 @keyframes route-progress { from { transform: scaleX(0); } to { transform: scaleX(.85); } }
 

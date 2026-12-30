@@ -2,18 +2,12 @@
 
 import { ReactNode, useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
-import Lenis from "lenis";
-import { gsap } from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-
-gsap.registerPlugin(ScrollTrigger);
+import type Lenis from "lenis";
 
 /**
  * Site-wide smooth scroll. Wraps the app once (in the root layout) and:
- *  - drives Lenis's inertial scroll loop off requestAnimationFrame
- *  - syncs GSAP ScrollTrigger to Lenis's scroll position via a scrollerProxy
- *    so ScrollTrigger-driven sequences (hero draw-in, pinned sections, the
- *    final CTA scrub) read the same scroll value Lenis is animating.
+ *  - runs Lenis's inertial scroll loop. The library is loaded after the page is ready, so it never
+ *    delays the first view; until then the browser's own scrolling works as usual.
  *  - resets scroll to the top on every route change (Lenis owns the scroll
  *    position, so the browser's own scroll-restoration doesn't apply).
  *  - respects prefers-reduced-motion by skipping Lenis entirely and letting
@@ -24,51 +18,28 @@ export function SmoothScrollProvider({ children }: { children: ReactNode }) {
   const pathname = usePathname();
 
   useEffect(() => {
-    const prefersReduced = window.matchMedia(
-      "(prefers-reduced-motion: reduce)",
-    ).matches;
+    // Touch screens keep their native scrolling (Lenis only smooths the mouse wheel), so skip the download there.
+    if (window.matchMedia("(prefers-reduced-motion: reduce), (hover: none)").matches) return;
 
-    if (prefersReduced) {
-      return;
-    }
-
-    const lenis = new Lenis({
-      duration: 1.1,
-      easing: (t: number) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-      smoothWheel: true,
-    });
-    lenisRef.current = lenis;
-
-    lenis.on("scroll", ScrollTrigger.update);
-
-    const onTick = (time: number) => {
-      lenis.raf(time * 1000);
-    };
-    gsap.ticker.add(onTick);
-    gsap.ticker.lagSmoothing(0);
-
-    ScrollTrigger.scrollerProxy(document.body, {
-      scrollTop(value) {
-        if (arguments.length && typeof value === "number") {
-          lenis.scrollTo(value, { immediate: true });
-        }
-        return lenis.animatedScroll;
-      },
-      getBoundingClientRect() {
-        return {
-          top: 0,
-          left: 0,
-          width: window.innerWidth,
-          height: window.innerHeight,
-        };
-      },
-    });
+    let cancelled = false;
+    import("lenis")
+      .then(({ default: LenisScroll }) => {
+        if (cancelled) return;
+        lenisRef.current = new LenisScroll({
+          duration: 1.1,
+          easing: (t: number) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+          smoothWheel: true,
+          autoRaf: true,
+        });
+      })
+      .catch(() => {
+        // Could not load (offline, blocked): native scrolling stays in place.
+      });
 
     return () => {
+      cancelled = true;
+      lenisRef.current?.destroy();
       lenisRef.current = null;
-      lenis.destroy();
-      gsap.ticker.remove(onTick);
-      ScrollTrigger.getAll().forEach((trigger) => trigger.kill());
     };
   }, []);
 
