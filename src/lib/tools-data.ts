@@ -19,15 +19,6 @@ export const simulators = [
     points: ["21 TEE views, 0–180° multiplane", "Colour, PW, CW and bubble study", "17 cases with quiz and report"],
   },
   {
-    id: "ct",
-    title: "CT Simulator",
-    tag: "New",
-    text: "Run a cardiac CT from start to finish: plan the scan, score calcium, time the contrast bolus, then read CT coronary angiography in MPR, curved MPR and 3D and write a CAD-RADS report.",
-    href: "/ct-simulator",
-    image: "/images/sim-ct.jpg",
-    points: ["Calcium score and bolus tracking", "MPR, CPR, cross-section and 3D", "16 cases with CAD-RADS 2.0"],
-  },
-  {
     id: "ecg",
     title: "ECG Mastery",
     tag: "Simulator",

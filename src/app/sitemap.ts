@@ -20,7 +20,6 @@ const staticRoutes = [
   "/simulators",
   "/echo-simulator",
   "/tee-simulator",
-  "/ct-simulator",
   "/echo-calculators",
   "/syntax-score",
   "/cath-lab-cheat-sheet",

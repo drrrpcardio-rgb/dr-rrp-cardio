@@ -116,7 +116,7 @@ export function Hero() {
             </span>
             <span className="text-left leading-tight">
               <span className="block text-sm font-semibold text-white">Free simulators</span>
-              <span className="block text-xs text-royal-200">Echo · CT · ECG · Cath lab</span>
+              <span className="block text-xs text-royal-200">Echo · TEE · ECG · Cath lab</span>
             </span>
           </Link>
         </div>
