@@ -75,24 +75,16 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             <h1 className="mt-2 font-heading text-4xl leading-[1.1] font-semibold text-white sm:text-5xl lg:text-[3.4rem]">{post.title}</h1>
             <p className="mt-5 max-w-2xl text-lg leading-relaxed text-royal-100">{post.description}</p>
 
-            <ul className="mt-8 space-y-3">
-              {authors.map((a, i) => (
-                <li key={a.name} className={i === 0 ? "flex items-center gap-3" : "pl-[3.75rem]"}>
-                  {i === 0 && <RrpBadge className="size-12 bg-gold-400 text-royal-950" />}
-                  {i === 0 ? (
-                    <span className="leading-snug">
-                      <span className="block font-heading text-xl font-semibold text-white sm:text-2xl">{a.name}</span>
-                      {a.title && <span className="block text-sm text-royal-200">{a.title}</span>}
-                    </span>
-                  ) : (
-                    <span className="text-xs leading-snug">
-                      <span className="font-semibold text-royal-100">{a.name}</span>
-                      {a.title && <span className="text-royal-300"> · {a.title}</span>}
-                    </span>
-                  )}
-                </li>
-              ))}
-            </ul>
+            {/* Main author only; co-authors are credited in "About the authors" at the end of the post. */}
+            {authors[0] && (
+              <div className="mt-8 flex items-center gap-3">
+                <RrpBadge className="size-12 bg-gold-400 text-royal-950" />
+                <span className="leading-snug">
+                  <span className="block font-heading text-xl font-semibold text-white sm:text-2xl">{authors[0].name}</span>
+                  {authors[0].title && <span className="block text-sm text-royal-200">{authors[0].title}</span>}
+                </span>
+              </div>
+            )}
             <p className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-royal-200">
               <span>{formatDate(post.date)}</span>
               <span className="inline-flex items-center gap-1.5">
