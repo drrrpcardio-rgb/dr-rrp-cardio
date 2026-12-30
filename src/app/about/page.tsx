@@ -65,7 +65,7 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-[0.8fr_1.2fr]">
           <Reveal>
             <div className="relative mx-auto aspect-[4/5] w-full max-w-sm overflow-hidden rounded-3xl">
-              <Image src="/images/founder-portrait-2.jpg" alt={`${founder.name}, ${founder.role}`} fill sizes="(max-width: 1024px) 90vw, 400px" className="object-cover object-top" />
+              <Image src="/images/founder-portrait-2.webp" alt={`${founder.name}, ${founder.role}`} fill sizes="(max-width: 1024px) 90vw, 400px" className="object-cover object-top" />
             </div>
           </Reveal>
           <Reveal delay={0.1}>

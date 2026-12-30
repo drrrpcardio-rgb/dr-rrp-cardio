@@ -20,16 +20,37 @@ export default function Home() {
       <StatsBar />
       <TopicStrip />
       <LearningPath />
-      <SimulationLab />
-      <FeaturedCourses />
-      <FounderIntro />
-      <TeachingModel />
-      <UpcomingProgrammes />
-      <LatestCaseFiles />
-      <CertificateSection />
-      <FreeLearningStrip />
-      <HomeFAQ />
-      <FinalCTA />
+      {/* Below the first screens: `.defer-section` skips layout and animation until the visitor scrolls near. */}
+      <div className="defer-section">
+        <SimulationLab />
+      </div>
+      <div className="defer-section">
+        <FeaturedCourses />
+      </div>
+      <div className="defer-section">
+        <FounderIntro />
+      </div>
+      <div className="defer-section">
+        <TeachingModel />
+      </div>
+      <div className="defer-section">
+        <UpcomingProgrammes />
+      </div>
+      <div className="defer-section">
+        <LatestCaseFiles />
+      </div>
+      <div className="defer-section">
+        <CertificateSection />
+      </div>
+      <div className="defer-section">
+        <FreeLearningStrip />
+      </div>
+      <div className="defer-section">
+        <HomeFAQ />
+      </div>
+      <div className="defer-section">
+        <FinalCTA />
+      </div>
     </>
   );
 }

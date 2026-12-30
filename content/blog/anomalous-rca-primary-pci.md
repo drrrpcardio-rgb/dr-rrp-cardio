@@ -35,7 +35,7 @@ Anomalous origin of the right coronary artery from the opposite (left) sinus of 
 
 A 61-year-old man presented with chest pain lasting more than six hours and still ongoing, with hypotension. The 12-lead ECG showed ST elevation in the inferior leads (II, III and aVF), and the rhythm strip showed complete heart block. Echocardiography showed mild LV dysfunction and severe RV dysfunction. The diagnosis was acute inferior STEMI with right ventricular infarction, complete heart block and cardiogenic shock.
 
-![Admission ECG with rhythm strip showing inferior ST elevation and complete heart block](/images/blog/anomalous-rca/admission-ecg.png)
+![Admission ECG with rhythm strip showing inferior ST elevation and complete heart block](/images/blog/anomalous-rca/admission-ecg.jpg)
 
 *Figure 1. Admission ECG with rhythm strip: inferior ST elevation with complete heart block.*
 

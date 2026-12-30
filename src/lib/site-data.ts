@@ -40,7 +40,7 @@ export const contactEmail = "drrrpcardio@gmail.com";
  * you want a dismissed banner to reappear for returning visitors.
  */
 export const announcement = {
-  enabled: true,
+  enabled: false,
   id: "ecg-level-2-dec-2026",
   text: "RRP Cardio ECG – Level 2 is coming in December — enquiries now open.",
   href: "/courses/ecg",

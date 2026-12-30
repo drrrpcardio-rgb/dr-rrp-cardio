@@ -43,7 +43,7 @@ src/
     site-data.ts          brand name/wordmark, course-title prefix, founder
                           name/credentials, official enquiry email — single
                           source of truth every component reads from
-    smooth-scroll-provider.tsx   Lenis + ScrollTrigger wiring
+    smooth-scroll-provider.tsx   Lenis smooth scroll (loaded after the page)
     motion-provider.tsx  Framer Motion MotionConfig (reduced-motion handling)
     use-reduced-motion.ts
 public/

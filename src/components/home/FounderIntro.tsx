@@ -17,7 +17,7 @@ export function FounderIntro() {
             <div className="rounded-[2rem] bg-gradient-to-br from-gold-300 via-gold-500 to-royal-700 p-[3px] shadow-2xl shadow-royal-900/25">
               <div className="relative aspect-[4/5] overflow-hidden rounded-[calc(2rem-3px)] bg-mist-100">
                 <Image
-                  src="/images/founder-portrait-1.jpg"
+                  src="/images/founder-portrait-1.webp"
                   alt={`${founder.name}, ${founder.role}, ${brand.name}`}
                   fill
                   sizes="(max-width: 768px) 90vw, 420px"
