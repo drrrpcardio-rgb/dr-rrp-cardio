@@ -14,6 +14,10 @@ kicker: "From the Echo Lab · Echocardiography"
 author: "Dr. A. Rajaram Prasad"
 author_title: "MD, DM, FSCAI · Consultant Interventional Cardiologist"
 author_bio: "Founder & Course Director, Dr. RRP Cardio."
+coauthors:
+  - name: "Kalaiyarasan G"
+    title: "Cardiovascular Technologist"
+    bio: "Cardiology Team, Dr. A. Rajaram Prasad"
 tagline: "Learn. Understand. Apply."
 cta_title: "Train your eye for echo"
 cta:
