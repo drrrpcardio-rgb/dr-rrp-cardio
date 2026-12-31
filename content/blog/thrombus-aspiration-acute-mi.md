@@ -107,9 +107,13 @@ A large, dominant artery, totally occluded by heavy clot, with the distal bed hi
 </figure>
 </div>
 
+![Gloved hand holding a blue filter basket with dark red strands and fragments of clot on the mesh of one compartment](/images/blog/thrombus-aspiration/aspirated-thrombus.jpg)
+
+*Figure 5. What came out: red thrombus from the aspirate, caught on the mesh of the filter basket.*
+
 <!-- VIDEO: /images/blog/thrombus-aspiration/final-result.mp4 loop -->
 
-*Figure 5. Final result: the stented RCA, with TIMI III flow down to the PDA and PLV.*
+*Figure 6. Final result: the stented RCA, with TIMI III flow down to the PDA and PLV.*
 
 Afterwards the atrial fibrillation had a fast ventricular rate and was cardioverted with drugs. The non-culprit disease was planned for medical management.
 
@@ -121,7 +125,7 @@ Thrombus and debris can shower downstream during wiring, ballooning or stenting.
 
 ![Three panels: an occluded artery, debris showering downstream during PCI, and an open artery with blocked microvessels](/images/blog/thrombus-aspiration/clot-to-no-reflow.svg)
 
-*Figure 6. How clot turns a successful-looking PCI into poor myocardial reperfusion. Schematic, not to scale.*
+*Figure 7. How clot turns a successful-looking PCI into poor myocardial reperfusion. Schematic, not to scale.*
 
 ## From enthusiasm to caution
 
@@ -167,7 +171,7 @@ Technique matters, because a clot that slips from the catheter can end up in the
 
 ![Aspiration technique: syringe suction on, catheter advanced slowly through the clot, then withdrawn under suction into the guide](/images/blog/thrombus-aspiration/aspiration-technique.svg)
 
-*Figure 7. The three moments that matter: suction before contact, a slow pass, and continuous suction on the way out.*
+*Figure 8. The three moments that matter: suction before contact, a slow pass, and continuous suction on the way out.*
 
 1. Confirm good guide support and coaxial engagement.
 2. Prepare and flush the aspiration catheter fully.
